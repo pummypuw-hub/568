@@ -16,11 +16,15 @@
 [data-theme="light"] {
   --primary-color: #f0f4ff;
   --secondary-color: #e0e7ff;
+  --accent-color: #0066cc;
+  --neon-pink: #cc00cc;
+  --neon-blue: #0066cc;
   --text-primary: #0a0e27;
   --text-secondary: #4a5568;
-  --glass-bg: rgba(240, 244, 255, 0.8);
-  --glass-border: rgba(0, 112, 243, 0.3);
-  --neon-glow: 0 0 5px rgba(0, 212, 255, 0.5), 0 0 10px rgba(0, 212, 255, 0.3);
+  --glass-bg: rgba(255, 255, 255, 0.9);
+  --glass-border: rgba(0, 102, 204, 0.3);
+  --neon-glow: 0 0 8px rgba(0, 102, 204, 0.6), 0 0 16px rgba(0, 102, 204, 0.4);
+  --neon-pink-glow: 0 0 8px rgba(204, 0, 204, 0.6), 0 0 16px rgba(204, 0, 204, 0.4);
 }
 
 * {
