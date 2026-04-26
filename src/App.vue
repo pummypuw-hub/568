@@ -16,6 +16,7 @@
 import { onMounted } from 'vue'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
+import { ScrollToPlugin } from 'gsap/ScrollToPlugin'
 import Navigation from './components/Navigation.vue'
 import HeroSection from './components/HeroSection.vue'
 import ServicesSection from './components/ServicesSection.vue'
@@ -26,7 +27,7 @@ import ContactSection from './components/ContactSection.vue'
 import Footer from './components/Footer.vue'
 import BackgroundParticles from './components/BackgroundParticles.vue'
 
-gsap.registerPlugin(ScrollTrigger)
+gsap.registerPlugin(ScrollTrigger, ScrollToPlugin)
 
 onMounted(() => {
   gsap.from('.section', {
